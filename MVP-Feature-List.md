@@ -1,4 +1,4 @@
-# Create User - Sing Up, Login, Logout, & Demo User
+# User Authentication
 * Users can sign up for an account
 * Users can log in and log out of their account
 * A demo user option is available to explore the site
