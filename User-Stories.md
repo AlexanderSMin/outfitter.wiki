@@ -1,4 +1,4 @@
-#Users
+# Users
 
 ##  Sign Up
 As an unauthorized user, I want to be able to sign up for a new account using a form
@@ -24,7 +24,7 @@ Acceptance Criteria:
 * Demo users still have full functionality of the site and its features while using a demo user account
 * Demo users still can log out and have the ability to sign up or log in
 
-#Outfitter
+# Outfitter
 ## Posts
 As a logged in user:
 * I would like to be able to post and share to the timeline
@@ -39,3 +39,11 @@ Acceptance Criteria:
 
 ## Replies
 As a loggin in user:
+* I would like to be able to reply to posts on my timeline
+* I want to be able to edit my own reply on a post
+* I want to be able to delete my own reply. 
+Acceptance Criteria:
+* I can see all replies for a given post
+* I can add a reply to any post
+* I can edit my own reply
+* I can delete my own reply
