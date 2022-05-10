@@ -42,6 +42,7 @@ As a loggin in user:
 * I would like to be able to reply to posts on my timeline
 * I want to be able to edit my own reply on a post
 * I want to be able to delete my own reply. 
+
 Acceptance Criteria:
 * I can see all replies for a given post
 * I can add a reply to any post
