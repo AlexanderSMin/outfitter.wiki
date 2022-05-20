@@ -32,7 +32,7 @@ As a logged in user:
 * I would like to be able to see posts of other users on my timeline
 * I would like to be able to delete my own post
 Acceptance Criteria:
-* The user will provide a either a photo, caption, or both
+* The user will provide a caption
 * I can edit my own post
 * I can delete my own post, which would be deleted from the timeline
 * I can see all posts including my own on my timeline
