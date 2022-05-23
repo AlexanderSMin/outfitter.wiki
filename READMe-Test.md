@@ -7,18 +7,18 @@ https://outfitteralex.herokuapp.com/
 ## Application Breakdown
 **Frontend:**
 
-React, 
-Redux, 
-Javascript, 
-HTML, 
-CSS 
+* React, 
+* Redux, 
+* Javascript, 
+* HTML, 
+* CSS 
 
 **Backend**
 
-Flask,
-Python,
-PostreSQL,
-SQLAlchemy
+* Flask,
+* Python,
+* PostreSQL,
+* SQLAlchemy
 
 
 ## Setup
